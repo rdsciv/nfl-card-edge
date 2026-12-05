@@ -256,6 +256,13 @@
       "message": "Published live NFL snapshot; 963 players.",
       "attempts": 1,
       "retryAfter": null
+    },
+    "revision-2026-12-04": {
+      "status": "live",
+      "executedAt": "2026-12-05T02:40:28.120527Z",
+      "message": "Published live NFL snapshot; 964 players.",
+      "attempts": 1,
+      "retryAfter": null
     }
   }
 }
