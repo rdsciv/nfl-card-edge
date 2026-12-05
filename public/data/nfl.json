@@ -4,7 +4,7 @@
   "week": 12,
   "completedWeek": 12,
   "partialWeek": true,
-  "updatedAt": "2026-12-05T02:40:28.120527Z",
+  "updatedAt": "2026-12-05T19:30:21.282138Z",
   "sourceUrl": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "coverage": {
     "players": 964,
@@ -139838,6 +139838,76 @@
   ],
   "reports": [
     {
+      "id": "catchup-check-2026-12-05-9b6a5d82e2a5",
+      "date": "2026-12-05T19:30:21.282138Z",
+      "scheduledFor": "2026-12-05T15:15:00Z",
+      "kind": "catchup-check",
+      "season": 2026,
+      "week": 12,
+      "status": "live",
+      "playerCount": 964,
+      "leaders": [
+        {
+          "id": "00-0039164",
+          "name": "Anthony Richardson",
+          "score": 100.0
+        },
+        {
+          "id": "00-0040464",
+          "name": "DJ Uiagalelei",
+          "score": 100.0
+        },
+        {
+          "id": "00-0041511",
+          "name": "Omar Cooper Jr.",
+          "score": 100.0
+        },
+        {
+          "id": "00-0038104",
+          "name": "Tyquan Thornton",
+          "score": 98.5
+        },
+        {
+          "id": "00-0023459",
+          "name": "Aaron Rodgers",
+          "score": 96.7
+        },
+        {
+          "id": "00-0036972",
+          "name": "Mac Jones",
+          "score": 96.7
+        },
+        {
+          "id": "00-0040870",
+          "name": "Ja'Kobi Lane",
+          "score": 94.9
+        },
+        {
+          "id": "00-0038606",
+          "name": "Parker Washington",
+          "score": 92.8
+        },
+        {
+          "id": "00-0039075",
+          "name": "Puka Nacua",
+          "score": 91.7
+        },
+        {
+          "id": "00-0036407",
+          "name": "Jerry Jeudy",
+          "score": 88.0
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz"
+      ]
+    },
+    {
       "id": "revision-2026-12-04-14102ff93617",
       "date": "2026-12-05T02:40:28.120527Z",
       "scheduledFor": "2026-12-04T22:15:00Z",
@@ -142430,6 +142500,13 @@
   ],
   "jobs": [
     {
+      "id": "catchup-check-2026-12-05",
+      "date": "2026-12-05T19:30:21.282138Z",
+      "scheduledFor": "2026-12-05T15:15:00Z",
+      "status": "live",
+      "message": "Published live NFL snapshot; 964 players."
+    },
+    {
       "id": "revision-2026-12-04",
       "date": "2026-12-05T02:40:28.120527Z",
       "scheduledFor": "2026-12-04T22:15:00Z",
@@ -142694,37 +142771,37 @@
       "id": "nfl-schedule",
       "status": "live",
       "sourceUrl": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
-      "etag": "\"a557a978aeeb591fdd116c0208625eae77907d202f90c33d7ee54fb7ff31f545\"",
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
+      "etag": "\"97438403a0266306d8d84df333a9e8dd9d351f2fce3715e0719f26b8a6d46e30\"",
       "lastModified": null,
       "rows": 7548,
-      "hash": "86a7541ce4d0490d46ca7717c0939c18d3a9d5642fadba774d49f856d73bc84c"
+      "hash": "1fc1694aa7ee36fe1313e117b554a8131be8bd6b503f9fdc91ded78cda9e44d6"
     },
     {
       "id": "nfl-weekly-stats",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
-      "etag": "\"0x8DF522FA1DBCCE7\"",
-      "lastModified": "Fri, 04 Dec 2026 17:54:24 GMT",
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
+      "etag": "\"0x8DF52F8F1931B12\"",
+      "lastModified": "Sat, 05 Dec 2026 17:55:26 GMT",
       "rows": 12511,
-      "hash": "41c10a7d0d5a442e9136e19742feab958cc24a029856762557ba5a7c9a67ae8c"
+      "hash": "609c75e851e226e07a985711a3b0e9b22ca895f13b40c61187a47a9a57f2e22c"
     },
     {
       "id": "rosters",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
-      "etag": "\"0x8DF51D478E8D251\"",
-      "lastModified": "Fri, 04 Dec 2026 07:01:51 GMT",
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
+      "etag": "\"0x8DF529DA768FB7A\"",
+      "lastModified": "Sat, 05 Dec 2026 07:01:58 GMT",
       "rows": 3092,
-      "hash": "48910bbe6cdf456c8240fc7b325c91260695c359d2715b451768c14563f19fb6"
+      "hash": "eb4c37d37a37b5b5333fc605dfaf80c2e22a0264954617bc522c3616cc16c278"
     },
     {
       "id": "snap_counts",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
       "etag": "\"0x8DF51FE448772B9\"",
       "lastModified": "Fri, 04 Dec 2026 12:01:02 GMT",
       "rows": 16801,
@@ -142734,32 +142811,32 @@
       "id": "injuries",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
-      "etag": "\"0x8DF51D4594DEA1F\"",
-      "lastModified": "Fri, 04 Dec 2026 07:00:58 GMT",
-      "rows": 4153,
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
+      "etag": "\"0x8DF529D864C96C2\"",
+      "lastModified": "Sat, 05 Dec 2026 07:01:02 GMT",
+      "rows": 4182,
       "latestDate": null,
       "latestWeek": 13,
-      "hash": "b29d3221a3d268dc8fce50e5a126a8eb2a9e02bfb4b8d7f470f56fb341b06b47"
+      "hash": "fc70a039dea6545c3175b481306f548030a3d71d15366518001872741358250f"
     },
     {
       "id": "depth_charts",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz",
-      "retrievedAt": "2026-12-05T02:40:28.120527Z",
-      "etag": "\"0x8DF51D46062C427\"",
-      "lastModified": "Fri, 04 Dec 2026 07:01:10 GMT",
-      "rows": 872147,
-      "latestDate": "2026-12-04T07:01:00Z",
+      "retrievedAt": "2026-12-05T19:30:21.282138Z",
+      "etag": "\"0x8DF529D89C50C77\"",
+      "lastModified": "Sat, 05 Dec 2026 07:01:08 GMT",
+      "rows": 874534,
+      "latestDate": "2026-12-05T07:00:59Z",
       "latestWeek": 0,
-      "hash": "18ffc607a1c6b76058ca67f2ab42e10fdd05efd1e68a0d349d1b31c20ebe5b8a"
+      "hash": "c5e005d039eb98875b9d32eb385f3cc01f0982d22420297f0fda1492a5f1c873"
     }
   ],
   "nextRun": {
-    "at": "2026-12-05T15:15:00Z",
-    "local": "2026-12-05T09:15:00-06:00",
+    "at": "2026-12-08T15:15:00Z",
+    "local": "2026-12-08T09:15:00-06:00",
     "timeZone": "America/Chicago",
-    "kind": "catchup-check"
+    "kind": "weekly"
   },
   "methodology": {
     "baseline": "Latest completed player game versus prior three available completed games.",
@@ -142767,6 +142844,6 @@
     "score": "50 + 50 \u00d7 weighted normalized usage change, clipped to 0\u2013100. WR/TE targets 55% (scale 6) and target share 45% (scale .20); RB carries 65% (scale 10), targets 35% (scale 5); QB attempts 80% (scale 15), carries 20% (scale 5). Each component change is clipped to \u00b11. Missing components are omitted and weights renormalized. No prior games means neutral 50. This is a transparent usage heuristic, not a calibrated investment forecast.",
     "catalysts": "No injury/depth catalyst is inferred automatically. Optional provider health is shown separately."
   },
-  "watermark": "14102ff93617b5407c5db8f822d1afda963cfa35629874c27a510b4995efabca",
-  "lastAttemptAt": "2026-12-05T02:40:28.120527Z"
+  "watermark": "9b6a5d82e2a55a364ca53022ed4917e509fecd41f8ecebc5f97d8a1d30d14bc9",
+  "lastAttemptAt": "2026-12-05T19:30:21.282138Z"
 }
