@@ -3,11 +3,11 @@
   "season": 2026,
   "week": 13,
   "completedWeek": 13,
-  "partialWeek": false,
-  "updatedAt": "2026-12-08T20:52:30.752243Z",
+  "partialWeek": true,
+  "updatedAt": "2026-12-12T11:30:17.110456Z",
   "sourceUrl": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "coverage": {
-    "players": 964,
+    "players": 967,
     "games": 193,
     "positions": [
       "QB",
@@ -33834,8 +33834,8 @@
           "teamTargets": 27.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.07,
+          "snaps": 5.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -33855,8 +33855,8 @@
           "teamTargets": 34.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.0,
+          "snaps": 0.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -33876,8 +33876,8 @@
           "teamTargets": 22.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.0,
+          "snaps": 0.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -33897,8 +33897,8 @@
           "teamTargets": 34.0,
           "targetShare": 0.029411764705882353,
           "airYardsShare": -0.009237875288683603,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.08,
+          "snaps": 5.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -33919,8 +33919,8 @@
         "teamTargets": 34.0,
         "targetShare": 0.029411764705882353,
         "airYardsShare": -0.009237875288683603,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.08,
+        "snaps": 5.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -53570,6 +53570,47 @@
       }
     },
     {
+      "id": "00-0032434",
+      "name": "Brandon Allen",
+      "team": "NE",
+      "position": "QB",
+      "history": [],
+      "latest": {
+        "week": null,
+        "targets": null,
+        "receptions": null,
+        "yards": null,
+        "carries": null,
+        "touches": null,
+        "attempts": null,
+        "targetShare": null,
+        "snapShare": null,
+        "routes": null
+      },
+      "baseline": {
+        "games": 0,
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      },
+      "score": 50,
+      "trend": 0,
+      "reasons": [
+        "No completed-game stats available for this rostered player; score is neutral."
+      ],
+      "components": [],
+      "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+      "seasonToDate": {
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      }
+    },
+    {
       "id": "00-0037382",
       "name": "Brandon Johnson",
       "team": "PIT",
@@ -60562,7 +60603,7 @@
     {
       "id": "00-0041384",
       "name": "Evan Svoboda",
-      "team": "LAC",
+      "team": "NO",
       "position": "TE",
       "history": [],
       "latest": {
@@ -61541,7 +61582,7 @@
     {
       "id": "00-0036635",
       "name": "Ihmir Smith-Marsette",
-      "team": "CAR",
+      "team": "BAL",
       "position": "WR",
       "history": [],
       "latest": {
@@ -64630,7 +64671,7 @@
     {
       "id": "00-0041366",
       "name": "Jameson Geers",
-      "team": "ARI",
+      "team": "MIA",
       "position": "TE",
       "history": [],
       "latest": {
@@ -65687,6 +65728,47 @@
       }
     },
     {
+      "id": "00-0033897",
+      "name": "Joe Mixon",
+      "team": "SEA",
+      "position": "RB",
+      "history": [],
+      "latest": {
+        "week": null,
+        "targets": null,
+        "receptions": null,
+        "yards": null,
+        "carries": null,
+        "touches": null,
+        "attempts": null,
+        "targetShare": null,
+        "snapShare": null,
+        "routes": null
+      },
+      "baseline": {
+        "games": 0,
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      },
+      "score": 50,
+      "trend": 0,
+      "reasons": [
+        "No completed-game stats available for this rostered player; score is neutral."
+      ],
+      "components": [],
+      "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+      "seasonToDate": {
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      }
+    },
+    {
       "id": "00-0041087",
       "name": "Joe Royer",
       "team": "CLE",
@@ -66550,8 +66632,8 @@
           "teamTargets": 38.0,
           "targetShare": 0.02631578947368421,
           "airYardsShare": -0.008,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.08,
+          "snaps": 5.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -66572,8 +66654,8 @@
         "teamTargets": 38.0,
         "targetShare": 0.02631578947368421,
         "airYardsShare": -0.008,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.08,
+        "snaps": 5.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -70475,7 +70557,7 @@
     {
       "id": "00-0041542",
       "name": "Malick Meiga",
-      "team": "SEA",
+      "team": "MIA",
       "position": "WR",
       "history": [],
       "latest": {
@@ -72137,8 +72219,8 @@
           "teamTargets": 27.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.04,
+          "snaps": 2.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -72159,8 +72241,8 @@
         "teamTargets": 27.0,
         "targetShare": 0.0,
         "airYardsShare": 0.0,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.04,
+        "snaps": 2.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -72878,8 +72960,8 @@
           "teamTargets": 31.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.06,
+          "snaps": 4.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -72900,8 +72982,8 @@
         "teamTargets": 31.0,
         "targetShare": 0.0,
         "airYardsShare": 0.0,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.06,
+        "snaps": 4.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -73219,8 +73301,8 @@
           "teamTargets": 29.0,
           "targetShare": 0.034482758620689655,
           "airYardsShare": 0.035830618892508145,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.28,
+          "snaps": 18.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -73241,8 +73323,8 @@
         "teamTargets": 29.0,
         "targetShare": 0.034482758620689655,
         "airYardsShare": 0.035830618892508145,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.28,
+        "snaps": 18.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -77255,9 +77337,50 @@
       }
     },
     {
+      "id": "00-0040053",
+      "name": "Tyrone Broden",
+      "team": "SEA",
+      "position": "WR",
+      "history": [],
+      "latest": {
+        "week": null,
+        "targets": null,
+        "receptions": null,
+        "yards": null,
+        "carries": null,
+        "touches": null,
+        "attempts": null,
+        "targetShare": null,
+        "snapShare": null,
+        "routes": null
+      },
+      "baseline": {
+        "games": 0,
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      },
+      "score": 50,
+      "trend": 0,
+      "reasons": [
+        "No completed-game stats available for this rostered player; score is neutral."
+      ],
+      "components": [],
+      "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+      "seasonToDate": {
+        "targets": null,
+        "carries": null,
+        "attempts": null,
+        "touches": null,
+        "targetShare": null
+      }
+    },
+    {
       "id": "00-0040476",
       "name": "Ulysses Bentley IV",
-      "team": "NO",
+      "team": "CLE",
       "position": "RB",
       "history": [],
       "latest": {
@@ -94956,8 +95079,8 @@
           "teamTargets": 33.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.12,
+          "snaps": 8.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -94977,8 +95100,8 @@
           "teamTargets": 37.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.04,
+          "snaps": 3.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -94998,8 +95121,8 @@
           "teamTargets": 28.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.0,
+          "snaps": 0.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -95020,8 +95143,8 @@
         "teamTargets": 28.0,
         "targetShare": 0.0,
         "airYardsShare": 0.0,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.0,
+        "snaps": 0.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -108435,8 +108558,8 @@
           "teamTargets": 29.0,
           "targetShare": 0.034482758620689655,
           "airYardsShare": 0.01327433628318584,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.16,
+          "snaps": 11.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108456,8 +108579,8 @@
           "teamTargets": 29.0,
           "targetShare": 0.06896551724137931,
           "airYardsShare": 0.08480565371024736,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.11,
+          "snaps": 7.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108477,8 +108600,8 @@
           "teamTargets": 30.0,
           "targetShare": 0.1,
           "airYardsShare": 0.05303030303030303,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.21,
+          "snaps": 15.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108498,8 +108621,8 @@
           "teamTargets": 48.0,
           "targetShare": 0.08333333333333333,
           "airYardsShare": 0.12585812356979406,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.62,
+          "snaps": 52.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108519,8 +108642,8 @@
           "teamTargets": 36.0,
           "targetShare": 0.1111111111111111,
           "airYardsShare": 0.2374429223744292,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.62,
+          "snaps": 37.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108540,8 +108663,8 @@
           "teamTargets": 39.0,
           "targetShare": 0.05128205128205128,
           "airYardsShare": 0.037900874635568516,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.21,
+          "snaps": 14.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108561,8 +108684,8 @@
           "teamTargets": 43.0,
           "targetShare": 0.06976744186046512,
           "airYardsShare": 0.062111801242236024,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.25,
+          "snaps": 17.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108582,8 +108705,8 @@
           "teamTargets": 27.0,
           "targetShare": 0.037037037037037035,
           "airYardsShare": 0.11398963730569948,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.07,
+          "snaps": 4.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108603,8 +108726,8 @@
           "teamTargets": 37.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.17,
+          "snaps": 12.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108624,8 +108747,8 @@
           "teamTargets": 39.0,
           "targetShare": 0.0,
           "airYardsShare": 0.0,
-          "snapShare": null,
-          "snaps": null,
+          "snapShare": 0.63,
+          "snaps": 48.0,
           "routes": null,
           "routeShare": null,
           "redZoneOpportunities": null,
@@ -108646,8 +108769,8 @@
         "teamTargets": 39.0,
         "targetShare": 0.0,
         "airYardsShare": 0.0,
-        "snapShare": null,
-        "snaps": null,
+        "snapShare": 0.63,
+        "snaps": 48.0,
         "routes": null,
         "routeShare": null,
         "redZoneOpportunities": null,
@@ -146988,6 +147111,76 @@
   ],
   "reports": [
     {
+      "id": "revision-2026-12-11-432b0779efdf",
+      "date": "2026-12-12T11:30:17.110456Z",
+      "scheduledFor": "2026-12-11T22:15:00Z",
+      "kind": "revision",
+      "season": 2026,
+      "week": 13,
+      "status": "live",
+      "playerCount": 967,
+      "leaders": [
+        {
+          "id": "00-0039164",
+          "name": "Anthony Richardson",
+          "score": 100.0
+        },
+        {
+          "id": "00-0040464",
+          "name": "DJ Uiagalelei",
+          "score": 100.0
+        },
+        {
+          "id": "00-0036900",
+          "name": "Ja'Marr Chase",
+          "score": 100.0
+        },
+        {
+          "id": "00-0041511",
+          "name": "Omar Cooper Jr.",
+          "score": 100.0
+        },
+        {
+          "id": "00-0034960",
+          "name": "Jakobi Meyers",
+          "score": 98.6
+        },
+        {
+          "id": "00-0041368",
+          "name": "Harrison Wallace III",
+          "score": 98.5
+        },
+        {
+          "id": "00-0038104",
+          "name": "Tyquan Thornton",
+          "score": 98.5
+        },
+        {
+          "id": "00-0034771",
+          "name": "Mason Rudolph",
+          "score": 98.0
+        },
+        {
+          "id": "00-0039376",
+          "name": "Spencer Rattler",
+          "score": 98.0
+        },
+        {
+          "id": "00-0023459",
+          "name": "Aaron Rodgers",
+          "score": 96.7
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
+        "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz"
+      ]
+    },
+    {
       "id": "weekly-2026-12-08-e4837b67c3a2",
       "date": "2026-12-08T20:52:30.752243Z",
       "scheduledFor": "2026-12-08T15:15:00Z",
@@ -149720,6 +149913,13 @@
   ],
   "jobs": [
     {
+      "id": "revision-2026-12-11",
+      "date": "2026-12-12T11:30:17.110456Z",
+      "scheduledFor": "2026-12-11T22:15:00Z",
+      "status": "live",
+      "message": "Published live NFL snapshot; 967 players."
+    },
+    {
       "id": "weekly-2026-12-08",
       "date": "2026-12-08T20:52:30.752243Z",
       "scheduledFor": "2026-12-08T15:15:00Z",
@@ -149998,72 +150198,72 @@
       "id": "nfl-schedule",
       "status": "live",
       "sourceUrl": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"f4c5355a475e16615137eba00c54cb03d1a380af6e7da3c4a3501e8e1998b113\"",
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"e697c907d23508ad611453d1f5db91c8c27583ca3a918d8725a1bf0949c62d24\"",
       "lastModified": null,
       "rows": 7548,
-      "hash": "6a129e68f8f9b2f446d242b821afb73ffcc1b8d80d5fc477f9202be4aed710af"
+      "hash": "ba61fcc2735f8ab338d26fb249e2bfcb5169033888cdcbfb2a26626e958b7290"
     },
     {
       "id": "nfl-weekly-stats",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"0x8DF554D009DB5F4\"",
-      "lastModified": "Tue, 08 Dec 2026 17:02:12 GMT",
-      "rows": 13386,
-      "hash": "07493f170060d2b0809eefc4d3e33100c6d701f30abf638d4147057503fbf7c4"
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"0x8DF5836F9B89E0A\"",
+      "lastModified": "Sat, 12 Dec 2026 10:02:05 GMT",
+      "rows": 13455,
+      "hash": "b91264045fcea951040c1daf66a4a038961f319315d39cbcf1a4665fa9f94b20"
     },
     {
       "id": "rosters",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"0x8DF54F944F0D94F\"",
-      "lastModified": "Tue, 08 Dec 2026 07:02:49 GMT",
-      "rows": 3092,
-      "hash": "ed9c9479d45c49661dbffc145da7ed182c619f4f02806ab9bdc43032aa7ea7ca"
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"0x8DF581DCEFAB653\"",
+      "lastModified": "Sat, 12 Dec 2026 07:01:55 GMT",
+      "rows": 3100,
+      "hash": "c4fe2eae6b42580e03e42421074ba36c07e372fbba17db9e1000127fe20a1c18"
     },
     {
       "id": "snap_counts",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"0x8DF55230D013A22\"",
-      "lastModified": "Tue, 08 Dec 2026 12:01:54 GMT",
-      "rows": 18018,
-      "hash": "e565fd4689909e5951859a6419d2d9c66d46a2f22ab01d3e14c5dcb17ecf7510"
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"0x8DF577E686CE379\"",
+      "lastModified": "Fri, 11 Dec 2026 12:00:53 GMT",
+      "rows": 18112,
+      "hash": "f9bee6b28136ab0abc3751a4dfba1653bf4465d1e203b27a2f69e607270b8366"
     },
     {
       "id": "injuries",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv.gz",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"0x8DF54F90858B20C\"",
-      "lastModified": "Tue, 08 Dec 2026 07:01:07 GMT",
-      "rows": 4182,
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"0x8DF581DADBA3480\"",
+      "lastModified": "Sat, 12 Dec 2026 07:01:00 GMT",
+      "rows": 4511,
       "latestDate": null,
-      "latestWeek": 13,
-      "hash": "68f3db338d50ca754c9b0e0634dba04c1d15c97e4581ec71e13798ff8c9490a1"
+      "latestWeek": 14,
+      "hash": "c37cf0312291cd1dc143dea44fe96f17acc0ffe008bbb67fdc5efccf1bd8514a"
     },
     {
       "id": "depth_charts",
       "status": "live",
       "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz",
-      "retrievedAt": "2026-12-08T20:52:30.752243Z",
-      "etag": "\"0x8DF54F90A51D63E\"",
-      "lastModified": "Tue, 08 Dec 2026 07:01:10 GMT",
-      "rows": 881788,
-      "latestDate": "2026-12-08T07:00:58Z",
+      "retrievedAt": "2026-12-12T11:30:17.110456Z",
+      "etag": "\"0x8DF581DB53B7353\"",
+      "lastModified": "Sat, 12 Dec 2026 07:01:12 GMT",
+      "rows": 893828,
+      "latestDate": "2026-12-12T07:01:03Z",
       "latestWeek": 0,
-      "hash": "067a236ae627200ec71b53444311c683c3b744bda50fa07b22e36201c6ef624d"
+      "hash": "3541f9e35c142796d9c424ddff0c88530d39a6ad80b76996c5ec5121691a0502"
     }
   ],
   "nextRun": {
-    "at": "2026-12-11T22:15:00Z",
-    "local": "2026-12-11T16:15:00-06:00",
+    "at": "2026-12-12T15:15:00Z",
+    "local": "2026-12-12T09:15:00-06:00",
     "timeZone": "America/Chicago",
-    "kind": "revision"
+    "kind": "catchup-check"
   },
   "methodology": {
     "baseline": "Latest completed player game versus prior three available completed games.",
@@ -150071,6 +150271,6 @@
     "score": "50 + 50 \u00d7 weighted normalized usage change, clipped to 0\u2013100. WR/TE targets 55% (scale 6) and target share 45% (scale .20); RB carries 65% (scale 10), targets 35% (scale 5); QB attempts 80% (scale 15), carries 20% (scale 5). Each component change is clipped to \u00b11. Missing components are omitted and weights renormalized. No prior games means neutral 50. This is a transparent usage heuristic, not a calibrated investment forecast.",
     "catalysts": "No injury/depth catalyst is inferred automatically. Optional provider health is shown separately."
   },
-  "watermark": "e4837b67c3a2349050c2af3e0294e7e73e6b33db0dbdc891e563d88dfbb38675",
-  "lastAttemptAt": "2026-12-08T20:52:30.752243Z"
+  "watermark": "432b0779efdf47469a1b376d46453f46f976f199a583f81bf1e161329244f5f7",
+  "lastAttemptAt": "2026-12-12T11:30:17.110456Z"
 }
