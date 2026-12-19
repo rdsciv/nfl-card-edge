@@ -305,6 +305,13 @@
       "message": "Published live NFL snapshot; 968 players.",
       "attempts": 1,
       "retryAfter": null
+    },
+    "catchup-check-2026-12-19": {
+      "status": "live",
+      "executedAt": "2026-12-19T18:51:12.660613Z",
+      "message": "Published live NFL snapshot; 968 players.",
+      "attempts": 1,
+      "retryAfter": null
     }
   }
 }
